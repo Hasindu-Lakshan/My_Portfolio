@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Hasindu Eranda | ICT & Creative Development</title>
+        <meta name="description" content="Hasindu Eranda, ICT student at the University of Vavuniya. Web development, robotics and practical prototypes in Sri Lanka.">
+        <link rel="stylesheet" href="style.css">
+        <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    </head>
+    <body>
+        <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+            <defs>
+                <clipPath id="outline" clipPathUnits="objectBoundingBox">
+                    <path transform="scale(.002)" d="M213 151L202 142 195 129 191 114 179 104 180 91 188 82 180 65 183 56 177 54 186 42 193 26 207 16 218 9 240 3 259 5 275 11 287 21 295 39 298 55 305 73 302 92 310 107 307 119 312 135 307 137 329 147 358 155 392 164 Q401 166 402 189L415 217 421 239 429 276 435 308 439 337 442 356 437 378 420 431 399 478 387 490 385 500H149L152 485 144 475 129 431 116 386 114 367 110 360 116 343 117 298 120 279 119 262 125 229 132 208 135 185 166 175 191 164Z M176 313L169 345 164 362 171 395 182 358 184 346Z M368 291L363 322 365 351 378 390 388 355 381 347Z" clip-rule="evenodd"/>
+            </clipPath>
+        </defs>
+        </svg>
+        <header>
+            <div class="wrap row"><a class="brand" href="#home" aria-label="Hasindu Eranda home">HE<b>.</b></a>
+                <nav id="nav"><a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <a class="btn" href="#contact">Let's talk <i data-lucide="arrow-up-right">↗</i>
+                </a>
+                <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i data-lucide="menu">☰</i>
+                </button>
+            </div>
+        </header>
+        <main>
+            <section id="home">
+                <div class="portrait"><img alt="Hasindu Eranda" src="https://tos.lingkeai.vip/yonghu/2026.12/15/20261215002541_f219fd375bbdd1df8414.png" onerror="this.onerror=()=>this.parentElement.hidden=true;this.src='profile.jpg'">
+                </div>
+                <div class="copy"><small class="status">Available for opportunities</small>
+                    <h1>Hasindu <br><em>Eranda.</em></h1>
+                    <p>I'm an ICT student at the University of Vavuniya. I build web apps and experiment with sensors, robotics and physical prototypes.</p>
+                    <div class="actions"><a href="#projects" class="btn primary">View projects <i data-lucide="arrow-down-right">↘</i></a>
+                        <button id="cv" class="btn">Download CV <i data-lucide="download">↓</i></button>
+                    </div>
+                </div>
+                <div class="row base meta"><a href="#about"><i data-lucide="arrow-down">↓</i> Scroll to explore</a><span><i data-lucide="map-pin">⌖</i>Sri Lanka</span>
+                </div>
+            </section>
+            <section id="about" class="split reveal">
+                <div><small>01 / About</small><h2>How I work<em>.</em></h2>
+                </div>
+                <div>
+                    <p class="lead">I like taking an everyday problem and building something I can put in someone’s hands.</p>
+                    <p>For NearHelp, that means making a nearby service easy to find in Sinhala or English. For my smart dustbin, it means opening the lid without touching it. I also make short videos to show how my builds work.</p>
+                </div>
+            </section>
+            <section id="skills"><small>02 / Skills</small>
+                <h2>My toolkit<em>.</em></h2>
+                <div class="tiles">
+                    <article class="tile"><i data-lucide="panels-top-left">▣</i>
+                    <h3>Web development</h3>
+                    <p>HTML5, CSS3, JavaScript and responsive interfaces</p>
+                </article>
+                <article class="tile"><i data-lucide="code-xml">&lt;/&gt;</i>
+                    <h3>Programming</h3>
+                    <p>Java, C, C++, C# and object-oriented programming</p>
+                </article>
+                <article class="tile"><i data-lucide="database">▤</i><h3>Databases</h3>
+                    <p>SQL, PostgreSQL, Supabase and row-level security</p>
+                </article>
+                <article class="tile"><i data-lucide="cpu">⌘</i>
+                    <h3>IoT & creative tech</h3>
+                    <p>Sensors, robotics, prototyping and video demos</p>
+                </article>
+                </div>
+            </section>
+            <section id="projects">
+                <div class="reveal"><small>03 / Projects</small><h2>Selected work<em>.</em></h2>
+                </div>
+                <div class="filters" role="group" aria-label="Filter projects">
+                    <button data-kind="all" aria-pressed="true">All work
+                    </button>
+                    <button data-kind="iot" aria-pressed="false">IoT & robotics
+                    </button>
+                    <button data-kind="web" aria-pressed="false">Web & creative
+                    </button>
+                </div>
+                <div class="works"></div>
+            </section>
+            <section class="split" id="education">
+                <div class="reveal"><small>04 / Education</small>
+                    <h2>My studies<em>.</em></h2>
+                </div>
+                <div class="timeline">
+                    <article class="reveal"><small>Currently studying</small>
+                    <h3>University of Vavuniya</h3>
+                    <p>Faculty of Technological Studies, Department of ICT</p>
+                </article>
+                <article class="reveal">
+                    <small>Pre-university
+                </small>
+                    <h3>G.C.E. Advanced Level</h3>
+                    <p>Information & Communication Technology stream</p>
+                </article>
+                </div>
+            </section>
+            <section id="contact" class="reveal">
+                <small>05 / Contact</small>
+                <h2>Let's build something<em>.</em></h2>
+                <p>I'm open to student projects, collaborations and early-career opportunities.</p><br>
+                <a class="email" href="mailto:hasindulakshan73@gmail.com">hasindulakshan73@gmail.com ↗</a>
+                <div class="links">
+                    <a href="https://github.com/Hasindu-Lakshan"><i data-lucide="github">↗</i>GitHub</a>
+                    <a href="https://www.linkedin.com/in/hasindu-lakshan-460684366/"><i data-lucide="linkedin">↗</i>LinkedIn</a>
+                    <a href="https://www.facebook.com/hasindu.ra.3"><i data-lucide="facebook">↗</i>Facebook</a>
+                </div>
+            </section>
+        </main>
+        <footer class="row"><span>© <span id="year"></span> Hasindu Eranda</span><a href="#home">Back to top ↑</a></footer>
+        <dialog aria-labelledby="title">
+            <button aria-label="Close"><i data-lucide="x">×</i></button>
+            <small id="category"></small>
+            <h2 id="title"></h2>
+            <p id="details"></p>
+            <small id="tags"></small>
+            <video controls hidden playsinline></video>
+        </dialog><script src="script.js" defer></script>
+    </body>
+</html>
